@@ -1,0 +1,33 @@
+{
+  "name": "palette",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config app/vite.config.ts",
+    "build": "tsc -p app/tsconfig.json && vite build --config app/vite.config.ts",
+    "preview": "vite preview --config app/vite.config.ts"
+  },
+  "dependencies": {
+    "@material/material-color-utilities": "0.4.0",
+    "jotai": "^2.19.1",
+    "lucide-react": "^0.525.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "styled-components": "^6.4.1"
+  },
+  "devDependencies": {
+    "@jest/globals": "^29.7.0",
+    "@types/node": "^22.15.21",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "globals": "^16.0.0",
+    "prettier": "^3.7.4",
+    "prettier-plugin-tailwindcss": "^0.7.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.26.1",
+    "vite": "^6.3.1"
+  }
+}
